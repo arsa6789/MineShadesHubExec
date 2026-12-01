@@ -8,12 +8,12 @@ import {
 	logImg,
 } from './images.js'
 
-const dirtTexture = TextureLoader(dirtImg)
-const grassTexture = TextureLoader(grassImg)
-const groundTexture = TextureLoader(grassImg)
-const glassTexture = TextureLoader(glassImg)
-const woodTexture = TextureLoader(woodImg)
-const logTexture = TextureLoader(logImg)
+const dirtTexture = new TextureLoader().load(dirtImg)
+const grassTexture = new TextureLoader().load(grassImg)
+const groundTexture = new TextureLoader().load(grassImg)
+const glassTexture = new TextureLoader().load(glassImg)
+const woodTexture = new TextureLoader().load(woodImg)
+const logTexture = new TextureLoader().load(logImg)
 
 export {
     dirtTexture,
